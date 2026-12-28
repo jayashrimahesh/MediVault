@@ -1,0 +1,249 @@
+.doctor-reviews-page {
+    min-height: 100vh;
+    padding: 30px 40px;
+    background: #080f20;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Header */
+
+.doctor-reviews-header {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.doctor-reviews-header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.doctor-reviews-header p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Summary section */
+
+.reviews-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    margin-bottom: 32px;
+}
+
+.review-summary-card {
+    padding: 25px;
+    background: #111c31;
+    border: 1px solid #263650;
+    border-radius: 12px;
+    transition: border-color 0.2s ease;
+}
+
+.review-summary-card:hover {
+    border-color: #6366f1;
+}
+
+.summary-label {
+    display: block;
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.review-summary-card h2 {
+    margin: 0 0 10px;
+    font-size: 32px;
+    color: #f1f5f9;
+}
+
+.rating-star {
+    color: #fbbf24;
+}
+
+.review-summary-card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Recent feedback */
+
+.reviews-list-section {
+    width: 100%;
+}
+
+.reviews-list-section > h2 {
+    margin: 0 0 20px;
+    font-size: 21px;
+    color: #f1f5f9;
+}
+
+/* Individual review cards */
+
+.doctor-reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.doctor-review-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 23px 25px;
+    background: #111c31;
+    border: 1px solid #263650;
+    border-radius: 12px;
+    transition: border-color 0.2s ease;
+}
+
+.doctor-review-card:hover {
+    border-color: #4f46e5;
+}
+
+.review-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.review-card-top h3 {
+    margin: 0 0 9px;
+    font-size: 17px;
+    color: #f1f5f9;
+}
+
+.review-appointment-date {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.review-rating {
+    color: #fbbf24;
+    font-size: 19px;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+/* Review text */
+
+.review-text {
+    margin-top: 20px;
+    padding: 16px 18px;
+    background: #0b1528;
+    border: 1px solid #263650;
+    border-radius: 9px;
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.empty-review {
+    color: #64748b;
+    font-style: italic;
+}
+
+.review-submitted-date {
+    margin: 14px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Empty state */
+
+.no-reviews {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 45px 25px;
+    background: #111c31;
+    border: 1px solid #263650;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.no-reviews-icon {
+    margin-bottom: 12px;
+    color: #818cf8;
+    font-size: 35px;
+}
+
+.no-reviews h3 {
+    margin: 0 0 10px;
+    font-size: 19px;
+    color: #f1f5f9;
+}
+
+.no-reviews p {
+    max-width: 500px;
+    margin: auto;
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Loading and error */
+
+.reviews-loading {
+    padding: 20px;
+    color: #94a3b8;
+    background: #111c31;
+    border: 1px solid #263650;
+    border-radius: 10px;
+}
+
+.reviews-error {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    background: #451f2a;
+    color: #fda4af;
+    border-radius: 8px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .doctor-reviews-page {
+        padding: 25px 20px;
+    }
+
+    .reviews-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .review-card-top {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .doctor-reviews-page {
+        padding: 20px 14px;
+    }
+
+    .doctor-reviews-header h1 {
+        font-size: 24px;
+    }
+
+    .review-summary-card {
+        padding: 20px;
+    }
+
+    .doctor-review-card {
+        padding: 18px;
+    }
+
+    .review-rating {
+        font-size: 17px;
+    }
+}

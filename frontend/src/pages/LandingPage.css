@@ -1,0 +1,464 @@
+
+.landing-page {
+    min-height: 100vh;
+    background: #080d19;
+    color: #f5f7ff;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.landing-page * {
+    box-sizing: border-box;
+}
+
+.landing-navbar {
+    width: 100%;
+    min-height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.landing-logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.landing-logo span {
+    color: #58d6c5;
+}
+
+.landing-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.landing-nav-links a {
+    color: #c0c8d8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.landing-nav-links a:hover {
+    color: #58d6c5;
+}
+
+.landing-nav-links .nav-login {
+    color: #ffffff;
+}
+
+.landing-nav-links .nav-register {
+    background: #58d6c5;
+    color: #07131a;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.landing-nav-links .nav-register:hover {
+    background: #77e5d5;
+    color: #07131a;
+}
+
+.landing-hero {
+    min-height: 610px;
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-tag {
+    color: #58d6c5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    margin: 0;
+    color: #f5f7ff;
+}
+
+.hero-content h1 span {
+    color: #58d6c5;
+}
+
+.hero-description {
+    max-width: 510px;
+    color: #aab5c8;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 25px 0 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.hero-primary-btn {
+    background: #58d6c5;
+    color: #07131a;
+}
+
+.hero-primary-btn:hover {
+    background: #7ae6d7;
+    transform: translateY(-2px);
+}
+
+.hero-secondary-btn {
+    border: 1px solid #46536a;
+    color: #f5f7ff;
+}
+
+.hero-secondary-btn:hover {
+    border-color: #58d6c5;
+    color: #58d6c5;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #75839b;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.hero-visual {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.visual-glow {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    background: #19bba7;
+    filter: blur(130px);
+    opacity: 0.2;
+    border-radius: 50%;
+}
+
+.health-card {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #172438, #101a2a);
+    border: 1px solid rgba(125, 224, 211, 0.2);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+}
+
+.health-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.card-label {
+    color: #58d6c5;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin: 0 0 8px;
+}
+
+.health-card-top h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.health-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(88, 214, 197, 0.14);
+    color: #58d6c5;
+    font-size: 24px;
+}
+
+.health-card-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.item-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.records-icon {
+    background: rgba(88, 214, 197, 0.13);
+    color: #58d6c5;
+}
+
+.appointment-icon {
+    background: rgba(112, 151, 255, 0.14);
+    color: #8baaff;
+}
+
+.profile-icon {
+    background: rgba(222, 151, 255, 0.13);
+    color: #d49aff;
+}
+
+.health-card-item strong {
+    font-size: 14px;
+}
+
+.health-card-item p {
+    margin: 5px 0 0;
+    color: #91a0b7;
+    font-size: 12px;
+}
+
+.card-footer {
+    margin-top: 15px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #aab5c8;
+    font-size: 12px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #58d6c5;
+}
+
+.landing-features {
+    padding: 85px 10%;
+    background: #0d1524;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading .hero-tag {
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+    margin: 0 0 15px;
+}
+
+.section-heading > p:last-child {
+    color: #9eabc0;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    background: #121e30;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(88, 214, 197, 0.45);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(88, 214, 197, 0.13);
+    color: #58d6c5;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.feature-card p {
+    color: #9eabc0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.landing-cta {
+    padding: 85px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #102b36, #101b2c);
+}
+
+.landing-cta h2 {
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.landing-cta p {
+    color: #aab5c8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 auto 25px;
+}
+
+.landing-footer {
+    min-height: 90px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #080d19;
+}
+
+.landing-footer p {
+    color: #75839b;
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .landing-hero {
+        grid-template-columns: 1fr;
+        padding: 75px 8%;
+        gap: 30px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .landing-navbar {
+        padding: 18px 5%;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .landing-logo {
+        font-size: 22px;
+    }
+
+    .landing-nav-links {
+        gap: 12px;
+    }
+
+    .landing-nav-links a {
+        font-size: 12px;
+    }
+
+    .landing-nav-links .nav-register {
+        padding: 9px 11px;
+    }
+
+    .landing-hero {
+        padding: 65px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .health-card {
+        padding: 22px;
+    }
+
+    .landing-features {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .landing-cta h2 {
+        font-size: 26px;
+    }
+
+    .landing-footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+}
