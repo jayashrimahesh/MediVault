@@ -1,50 +1,50 @@
 # MediVault
 ### Unified Health Record & Appointment Manager
 
-MediVault is a full-stack healthcare management application designed to simplify digital health record management and appointment scheduling.
+MediVault is a full-stack healthcare management application that streamlines digital health record management and appointment scheduling through a centralized platform.
 
-The platform provides a centralized system where patients can manage their health records, book medical appointments, and track appointment status. Doctors can manage their availability and patient appointments, while administrators can monitor platform activity and manage assignments.
+It enables patients to manage medical records and book appointments, doctors to manage availability and appointment requests, and administrators to oversee platform activity and doctor-patient assignments.
 
-Built with React, Node.js, Express.js, and PostgreSQL, MediVault focuses on secure authentication, role-based access control, structured healthcare data management, and efficient appointment workflows.
+Built using React, Node.js, Express.js, and PostgreSQL, the application combines role-based access control, secure authentication, and reliable appointment management.
 
 ## Key Features
 
 ### Patient Portal
-- Patient registration and secure login.
+- Patient registration and login.
 - Profile management.
 - Upload, view, edit, and download health records.
 - Book appointments with available doctors.
 - View appointment history and status.
-- Cancel existing appointments.
-- Notifications for appointment updates.
+- Cancel appointments.
+- Receive appointment notifications.
 
 ### Doctor Portal
 - Dedicated doctor dashboard.
 - Manage availability and consultation schedules.
-- View assigned appointments.
-- Approve or reject appointment requests.
-- View patient appointment details.
+- View appointment requests.
+- Approve or reject appointments.
+- Access patient appointment details.
 - Receive appointment notifications.
 
 ### Admin Portal
-- Administrative dashboard with platform statistics.
+- Dashboard with platform statistics.
 - Manage doctor-patient assignments.
-- Monitor healthcare platform activity.
+- Monitor platform activity.
 
 ### Authentication & Security
 - Role-based access control for patients, doctors, and administrators.
-- Protected routes and authenticated API requests.
-- Password validation.
+- Protected frontend routes.
+- Authenticated API requests.
+- Password strength validation.
 - Token-based authentication.
 - Backend authorization for restricted operations.
 
 ### Appointment Management
-- Dynamic doctor availability.
-- Automatic available-slot calculation.
-- Prevention of conflicting bookings.
+- Dynamic doctor availability and slot calculation.
+- Prevention of conflicting appointments.
 - Appointment status management.
-- Concurrency handling during simultaneous booking requests.
-- Consultation fee management (₹400 per appointment).
+- Database-level concurrency control for simultaneous booking requests.
+- Standardized consultation fee of ₹400.
 
 ## Technology Stack
 
@@ -54,42 +54,40 @@ Built with React, Node.js, Express.js, and PostgreSQL, MediVault focuses on secu
 | Backend | Node.js, Express.js |
 | Database | PostgreSQL |
 | Authentication | JWT, bcrypt |
-| API Architecture | REST APIs |
-| Development Tools | VS Code, npm, Git |
+| API | REST APIs |
+| Testing & Development | VS Code, npm, Git |
 
 ## Application Architecture
 
 ```text
-              MediVault
-                  |
-          React Frontend
-                  |
-          REST API Requests
-                  |
-          Express.js Backend
-                  |
-       Authentication Middleware
-                  |
-          Role-Based Access
-                  |
-       -----------------------
-       |          |          |
-    Patient    Doctor      Admin
-       |          |          |
-       -----------------------
-                  |
-           Business Logic
-                  |
-       -----------------------
-       |          |          |
-    Health    Appointment  Assignment
-    Records   Management   Management
-       |          |          |
-       -----------------------
-                  |
-             PostgreSQL
-                  |
-          Persistent Storage
+                 MediVault
+                     |
+              React Frontend
+                     |
+                REST APIs
+                     |
+              Express Backend
+                     |
+          Authentication & Authorization
+                     |
+              Role-Based Access
+                     |
+          -------------------------
+          |           |           |
+        Patient     Doctor       Admin
+          |           |           |
+          -------------------------
+                     |
+               Business Logic
+                     |
+          -------------------------
+          |           |           |
+       Health     Appointment  Assignment
+       Records    Management   Management
+          |           |           |
+          -------------------------
+                     |
+                 PostgreSQL
 ```
 
 ## Project Structure
@@ -98,13 +96,11 @@ Built with React, Node.js, Express.js, and PostgreSQL, MediVault focuses on secu
 health-record-manager/
 │
 ├── client/
-│   ├── public/
 │   └── src/
 │       ├── components/
 │       ├── pages/
 │       ├── context/
-│       ├── services/
-│       └── App.jsx
+│       └── services/
 │
 ├── server/
 │   ├── routes/
@@ -122,27 +118,29 @@ health-record-manager/
 ## Getting Started
 
 ### Prerequisites
-
-- Node.js
-- npm
+- Node.js and npm
 - PostgreSQL
 - Git
 
-### 1. Clone the Repository
+### Installation
+
+**1. Clone the repository**
 
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd health-record-manager
 ```
 
-### 2. Backend Setup
+**2. Install backend dependencies**
 
 ```bash
 cd server
 npm install
 ```
 
-Create a `.env` file inside the server directory and configure the required environment variables.
+**3. Configure environment variables**
+
+Create a `.env` file inside the `server` directory with the required database and authentication configuration.
 
 ```env
 PORT=5000
@@ -150,21 +148,13 @@ DATABASE_URL=your_postgresql_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Configure your PostgreSQL database and execute the required database schema.
-
-### 3. Start the Backend
+**4. Start the backend**
 
 ```bash
 npm start
 ```
 
-The backend runs at:
-
-```text
-http://localhost:5000
-```
-
-### 4. Frontend Setup
+**5. Start the frontend**
 
 Open another terminal:
 
@@ -174,28 +164,21 @@ npm install
 npm run dev
 ```
 
-The Vite development server will provide the frontend URL, typically:
-
-```text
-http://localhost:5173
-```
+The application will be available at the local Vite development URL.
 
 ## API Modules
 
-The backend provides REST API modules for the following operations:
-
-| Module | Functionality |
+| Endpoint | Functionality |
 |---|---|
-| `/api/auth` | Registration, login, and authentication |
+| `/api/auth` | User registration and authentication |
 | `/api/health-records` | Health record management |
-| `/api/appointments` | Appointment booking and management |
+| `/api/appointments` | Appointment scheduling and management |
 | `/api/assignments` | Doctor-patient assignments |
 
 ## Database
 
-MediVault uses PostgreSQL for persistent storage and relational data management.
+PostgreSQL provides relational data storage for:
 
-The database manages:
 - User accounts and roles.
 - Patient health records.
 - Doctor availability schedules.
@@ -205,19 +188,17 @@ The database manages:
 
 ## Engineering Highlights
 
-- Implemented a multi-role healthcare application with separate patient, doctor, and administrator workflows.
-- Developed RESTful APIs using Node.js and Express.js.
-- Designed relational database operations using PostgreSQL.
+- Developed a multi-role full-stack application with separate patient, doctor, and administrator workflows.
+- Designed RESTful backend APIs using Node.js and Express.js.
 - Implemented authentication and role-based authorization.
-- Developed appointment scheduling logic with conflict prevention.
-- Used database-level concurrency control to prevent simultaneous booking conflicts.
-- Integrated frontend and backend functionality into a unified application.
+- Developed appointment scheduling with dynamic slot availability.
+- Implemented database-level concurrency control to prevent conflicting bookings.
+- Integrated React frontend components with PostgreSQL-backed backend services.
 
 ## Future Enhancements
 
-- Integration with online payment gateways.
-- Real-time appointment notifications.
-- Medical report analytics.
+- Online payment gateway integration.
+- Advanced medical report analytics.
 - Enhanced health record visualization.
 - Integration with external healthcare systems.
 
